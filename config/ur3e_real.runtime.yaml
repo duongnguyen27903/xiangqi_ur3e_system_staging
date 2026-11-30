@@ -1,0 +1,33 @@
+robot:
+  model: ur3e
+  ip: 192.168.1.10
+  backend: ur_rtde
+connection:
+  timeout_s: 5.0
+  frequency_hz: 500.0
+control:
+  mode: remote_control
+  external_control:
+    ur_cap_port: 50002
+    host_ip: 192.168.1.10
+safety:
+  enable_motion: false
+  tcp_payload_verified: false
+  collision_review_verified: false
+  require_normal_safety_mode: true
+  notes: Keep motion disabled until TCP and total tool payload/CoG, workcell, risk
+    assessment, E-stop, workspace limits and low-speed commissioning are checked and
+    documented by the responsible integrator.
+calibration:
+  p00_tcp_pose_m_rad: null
+  p08_tcp_pose_m_rad: null
+  p90_tcp_pose_m_rad: null
+  normal_sign: 1
+motion:
+  speed_m_s: 0.01
+  acceleration_m_s2: 0.03
+  approach_clearance_m: null
+  lift_clearance_m: null
+  workspace:
+    min_base_m: null
+    max_base_m: null

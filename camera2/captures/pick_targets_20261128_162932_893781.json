@@ -1,0 +1,28 @@
+{
+  "timestamp": "2026-11-28T16:29:32.893781+07:00",
+  "camera": {
+    "name": "RealSense D455F",
+    "serial": "309622301084",
+    "product_id": "0B5C",
+    "firmware": "5.17.3.10",
+    "usb_type": "2.1",
+    "depth_scale_m_per_unit": "0.0010000000474974513",
+    "active_depth_profile": "640x480@15",
+    "active_color_profile": "640x480@15",
+    "usb2_conservative_mode": "True",
+    "depth_spatial_filter": "True"
+  },
+  "frame_number": 315,
+  "robot_ip": "192.168.1.10",
+  "tcp_pose_m_rad": null,
+  "handeye_loaded": false,
+  "selected_candidate_index": null,
+  "robot_task_event": null,
+  "source_cell_match": null,
+  "last_stable_target": null,
+  "destination_cell_match": null,
+  "candidates": [],
+  "motion_commands_sent": false,
+  "gripper_commands_sent": false,
+  "warning": "Candidate coordinates are for offline inspection only; validate calibration, workspace and grasp clearance before motion."
+}

@@ -3,16 +3,16 @@ node_modules/
 venv/
 __pycache__/
 *.py[cod]
-.env
-robot_controller/.env.robot
-config/ur3e_real.yaml
-config/ur3e_real.runtime.yaml
+# .env
+# robot_controller/.env.robot
+# config/ur3e_real.yaml
+# config/ur3e_real.runtime.yaml
 .setup_v6_complete
 setup_v6.log
 .DS_Store
 
 # Camera 2 local captures and calibration
-camera2/captures/
-camera2/calibration/handeye_samples.json
-config/handeye_calibration_d455f.json
+# camera2/captures/
+# camera2/calibration/handeye_samples.json
+# config/handeye_calibration_d455f.json
 models/camera2/*.pt

@@ -1,0 +1,94 @@
+{
+  "timestamp": "2026-11-30T11:53:21.004218+07:00",
+  "camera": {
+    "name": "RealSense D455F",
+    "serial": "309622301084",
+    "active_color_profile": "640x480@15",
+    "depth_alignment": "depth aligned to color",
+    "depth_scale_m_per_unit": 0.0010000000474974513
+  },
+  "frame_number": 302,
+  "robot_ip": "192.168.1.10",
+  "tcp_pose_m_rad": [
+    0.09054639948868974,
+    -0.3431097509895283,
+    0.26863172836355054,
+    0.33785272174768555,
+    3.0641219591494466,
+    -0.10937135974680168
+  ],
+  "handeye_loaded": true,
+  "handeye_file": "config/handeye_calibration_d455f_tcp175.json",
+  "selected_candidate_index": 0,
+  "selected_candidate": {
+    "candidate_index": 0,
+    "class_name": "manual_click",
+    "detector_source": "manual_pixel_selection",
+    "pixel_uv": [
+      256,
+      100
+    ],
+    "depth_m": 0.4140000343322754,
+    "camera_xyz_m": [
+      -0.06801827251911163,
+      -0.15779335796833038,
+      0.4140000343322754
+    ],
+    "base_xyz_m": [
+      0.14659816949010251,
+      -0.602687331582009,
+      0.021906551247419193
+    ],
+    "tcp_pose_m_rad": [
+      0.09054639948868974,
+      -0.3431097509895283,
+      0.26863172836355054,
+      0.33785272174768555,
+      3.0641219591494466,
+      -0.10937135974680168
+    ],
+    "frame_number": 302,
+    "robot_stationary": true,
+    "captured_utc": "2026-11-30T04:53:21.003370+00:00"
+  },
+  "robot_task_event": null,
+  "source_cell_match": null,
+  "last_stable_target": null,
+  "destination_cell_match": null,
+  "candidates": [
+    {
+      "candidate_index": 0,
+      "class_name": "manual_click",
+      "detector_source": "manual_pixel_selection",
+      "pixel_uv": [
+        256,
+        100
+      ],
+      "depth_m": 0.4140000343322754,
+      "camera_xyz_m": [
+        -0.06801827251911163,
+        -0.15779335796833038,
+        0.4140000343322754
+      ],
+      "base_xyz_m": [
+        0.14659816949010251,
+        -0.602687331582009,
+        0.021906551247419193
+      ],
+      "tcp_pose_m_rad": [
+        0.09054639948868974,
+        -0.3431097509895283,
+        0.26863172836355054,
+        0.33785272174768555,
+        3.0641219591494466,
+        -0.10937135974680168
+      ],
+      "frame_number": 302,
+      "robot_stationary": true,
+      "captured_utc": "2026-11-30T04:53:21.003370+00:00"
+    }
+  ],
+  "motion_commands_sent": false,
+  "gripper_commands_sent": false,
+  "warning": "Manual-click candidate for offline coordinate validation only. This is not a pick command. Verify depth surface, active TCP, Hand-Eye, workspace and independent Base reference before any motion."
+}

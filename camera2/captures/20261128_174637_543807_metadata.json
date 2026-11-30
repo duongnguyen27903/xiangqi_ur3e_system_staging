@@ -1,0 +1,37 @@
+{
+  "camera": {
+    "name": "RealSense D455F",
+    "serial": "309622301084",
+    "product_id": "0B5C",
+    "firmware": "5.17.3.10",
+    "usb_type": "2.1",
+    "depth_scale_m_per_unit": "0.0010000000474974513",
+    "active_depth_profile": "640x480@15",
+    "active_color_profile": "640x480@15",
+    "usb2_conservative_mode": "True",
+    "depth_spatial_filter": "True"
+  },
+  "frame_number": 2487,
+  "timestamp_ms": 1795862797528.8093,
+  "intrinsics_color_aligned": {
+    "width": 640,
+    "height": 480,
+    "fx": 385.79302978515625,
+    "fy": 385.34423828125,
+    "ppx": 318.8355712890625,
+    "ppy": 245.64837646484375,
+    "model": "distortion.inverse_brown_conrady",
+    "coeffs": [
+      -0.057996053248643875,
+      0.06670399755239487,
+      0.0006810164777562022,
+      0.0006035141414031386,
+      -0.021650275215506554
+    ]
+  },
+  "depth_scale_m_per_unit": 0.0010000000474974513,
+  "depth_valid_ratio_in_display_range": 0.8173177083333333,
+  "center_roi_depth_m": 0.4130000174045563,
+  "center_roi_mad_m": 0.0029999911785125732,
+  "depth_file_encoding": "uint16 millimetres; 0 means invalid"
+}
