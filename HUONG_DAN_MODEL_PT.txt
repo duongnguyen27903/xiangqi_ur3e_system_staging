@@ -1,0 +1,18 @@
+MODEL.PT DA DUOC TICH HOP
+=========================
+
+1. Model duoc dat tai:
+   models/camera2/xiangqi_piece_yolo.pt
+
+2. Chay setup_yolo_once.bat mot lan de cai dung Ultralytics runtime.
+3. Chay start_camera2_yolo.bat de mo preview RGB + YOLO + Depth.
+4. start_all.bat se tu chon YOLO viewer neu model va Ultralytics da co.
+
+Model: YOLO11s, Ultralytics 8.4.174, 15 classes.
+Class 7 = chessboard (adapter loai khoi danh sach muc tieu gap).
+14 class con lai duoc map ve ma quan co r_*/b_*.
+
+Chua co live accuracy test tren D455f cua ban. Hay kiem tra bounding box/class
+o dung khoang cach Pre-pick, truoc khi dung localization de tinh XYZ.
+
+Camera2 chi preview va localization; khong gui move/gripper commands.

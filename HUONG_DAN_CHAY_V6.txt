@@ -1,0 +1,254 @@
+HƯỚNG DẪN CHẠY XIANGQI UR3e – V6 (KHÔNG DÙNG DOCKER)
+=====================================================
+
+MỤC TIÊU
+--------
+- Cài Python packages và Node packages MỘT LẦN DUY NHẤT.
+- Sao chép core/onnx/resources MỘT LẦN DUY NHẤT.
+- Mỗi lần dùng sau này: chỉ double-click start_all.bat.
+- Giữ nguyên project V6: iVCam, ONNX, Game Manager, AI, dashboard,
+  D455f USB 2.1 và UR3e RTDE adapter.
+
+A. CHUẨN BỊ MỘT LẦN
+-------------------
+1. Giải nén file V6 vào một thư mục cố định, ví dụ:
+   D:\KLTN\Staging\xiangqi_ur3e_hardware_v6_usb2\xiangqi_ur3e_system
+
+2. Cài Node.js LTS và Python 3.12 x64 nếu máy chưa có.
+   Chỉ cần cài một lần trên Windows.
+
+3. Cắm Intel RealSense D455f vào máy. V6 chấp nhận USB 2.1,
+   không bắt buộc USB 3.x. Không cần cài lại RealSense mỗi lần chạy.
+
+4. Mở thư mục xiangqi_ur3e_system và double-click:
+       setup_once.bat
+
+5. Ở lần chạy đầu, script sẽ hỏi đường dẫn project cũ chứa các tài nguyên:
+       core\chessboard_detector.py
+       onnx\pose\4_v6-0301.onnx
+       onnx\layout_recognition\nano_v3-0319.onnx
+       resources\  (nếu có)
+
+   Dán đường dẫn ĐẦY ĐỦ đến thư mục project cũ, ví dụ:
+       D:\KLTN\Staging\UR3e_Xiangqi_iVCam_project\UR3e_Xiangqi_iVCam
+
+   Hoặc thư mục project V5 nếu trong đó thực sự có core và onnx.
+   Script tự copy các file còn thiếu vào V6 MỘT LẦN. File đã có sẽ được giữ
+   nguyên, không ghi đè. Nếu V6 đã có đủ core và hai model ONNX, sẽ không hỏi
+   đường dẫn và không copy lại.
+
+6. Script tự động:
+   - Tạo Python virtual environment .venv.
+   - Cài requirements.txt, requirements-camera2.txt và requirements-robot.txt.
+   - Chạy npm install để cài Node packages.
+   - Tạo .env, config\ur3e_real.yaml và robot_controller\.env.robot nếu chưa có.
+   - Chạy kiểm tra cú pháp và unit tests.
+
+   Quá trình cài đặt cần Internet và chỉ cần thực hiện lần đầu.
+   Không xóa .venv, node_modules, core, onnx, resources sau khi setup.
+   Nếu chạy lại setup_once.bat sau khi setup thành công, script sẽ nhận diện
+   setup marker và bỏ qua việc cài lại packages nếu .venv/node_modules còn đó.
+
+B. MỖI LẦN CHẠY PROJECT SAU KHI ĐÃ SETUP
+----------------------------------------
+1. Cắm D455f vào USB và bật robot UR3e nếu muốn kết nối robot.
+2. Double-click duy nhất:
+       start_all.bat
+3. Một câu hỏi sẽ xuất hiện: có muốn mở UR3e RTDE client ở chế độ READ-ONLY?
+   - Y: kết nối RTDE Receive và gửi readiness/status về server. Không gửi lệnh di chuyển
+        hay Tool I/O. ARM (nếu được server yêu cầu sau commissioning) chỉ mở kênh Control;
+        Hardware chess task vẫn bị chặn trong bản motion-only này.
+   - N: bỏ qua robot client; server, iVCam và D455f vẫn chạy.
+4. Các địa chỉ sẽ được mở:
+       Dashboard:       http://localhost:3000
+       Camera 1 Gradio: http://localhost:7860
+       Camera 2:        cửa sổ RGB/Aligned Depth của OpenCV
+5. Trong Camera 1, chọn camera e2eSoft iVCam và bật camera.
+6. Camera 2 hiển thị RGB và Depth từ Intel RealSense D455f.
+   Phím Q/Esc để thoát viewer; S để lưu RGB+Depth; T để chụp burst depth ổn định.
+
+C. DỪNG CÁC THÀNH PHẦN
+----------------------
+- Đóng cửa sổ terminal của Server, Camera 1, Camera 2 và Robot client.
+- Nếu chỉ muốn dừng Camera 2, nhấn Q trong cửa sổ viewer.
+- Không cần chạy lại setup_once.bat khi khởi động máy hoặc mở lại project.
+
+D. CÁC LỆNH CHỈ DÙNG KHI CẦN CHẨN ĐOÁN (KHÔNG PHẢI MỖI LẦN CHẠY)
+------------------------------------------------------------------
+- Kiểm tra D455f:
+    .venv\Scripts\python.exe -m camera2.diagnose
+- Xem phát hiện hình tròn để tạo dataset:
+    .venv\Scripts\python.exe -m camera2.piece_candidate_viewer --config config\camera2_d455f.yaml
+- Xem YOLO (chỉ khi đã có weights):
+    .venv\Scripts\python.exe -m camera2.yolo_viewer --config config\camera2_d455f.yaml
+- Kiểm tra kết nối UR3e (read-only):
+    .venv\Scripts\python.exe -m robot_controller.diagnose_connection --ip 192.168.1.10
+- Test Node:
+    npm test
+- Test Python:
+    .venv\Scripts\python.exe -m unittest discover -s tests -p "test_*.py" -v
+
+E. LƯU Ý QUAN TRỌNG
+-------------------
+1. Đây là V6, KHÔNG dùng Docker. Không cần docker build, docker compose,
+   USBIPD hay WSL để chạy project này.
+2. core/, onnx/, resources/ là tài nguyên riêng của project nhận diện cũ;
+   archive V6 không chứa các model ONNX riêng này. Setup script chỉ copy chúng
+   một lần từ project cũ. Nếu không còn project cũ, cần khôi phục các file này
+   từ backup.
+3. requirements-camera2-yolo.txt là tùy chọn; chỉ cài ultralytics khi đã có
+   YOLO weights phù hợp. V6 không kèm weights close-up đã train riêng cho D455f.
+4. D455f USB 2.1 được cấu hình 640x480 @ 15 FPS cho RGB và Depth.
+5. V6 hiện là bản UR3e MOTION-ONLY: đã xóa HITBOT driver, RTDEIO, Tool DO
+   writes, lệnh open/close và capture-bin. Không có lệnh điều khiển gripper.
+6. Các khóa motion vẫn giữ NO/false. Không sửa thành YES để bỏ qua kiểm tra
+   cell/E-stop, risk assessment, TCP/payload, calibration, workspace và collision.
+7. Robot mặc định chơi quân Đen; người chơi mặc định chơi quân Đỏ và đi trước.
+   Server kiểm tra quân nguồn của robot phải thuộc robotSide. Khi ăn quân, red
+   capturedPiece là quân đối phương ở ô đích; không phải quân nguồn robot.
+8. Server cố định Hardware Pick & Place ở trạng thái disabled trong bản motion-only.
+   Kể cả robot client cũ khai báo pick_place=true, server cũng không gửi task vật lý.
+   Simulation vẫn hoạt động đầy đủ.
+9. Camera 2 localization chưa tự động điều khiển robot. Cần YOLO, Hand-Eye,
+   Board Geometry và validation tọa độ trước khi tích hợp driver gắp riêng.
+
+F. NẾU CẦN CÀI LẠI
+------------------
+- Không xóa .venv, node_modules, core, onnx, resources nếu muốn tránh cài đặt/
+  copy lại.
+- Nếu chỉ lỗi package, chạy lại setup_once.bat; script sẽ sử dụng lại thư mục
+  đã có và pip/npm chỉ được chạy lại khi môi trường hoặc marker setup bị thiếu.
+
+============================================================
+CAMERA 2 YOLO MODEL (OPTIONAL)
+============================================================
+
+1. Copy your trained Ultralytics YOLO model to:
+   models\camera2\xiangqi_piece_yolo.pt
+
+2. Install the optional YOLO runtime only once:
+   Double-click setup_yolo_once.bat
+
+3. Run Camera 2 YOLO manually:
+   Double-click start_camera2_yolo.bat
+
+   Or run start_all.bat. If the weights file and Ultralytics are present,
+   start_camera2_viewer.bat automatically starts camera2.yolo_viewer.
+   Without weights, it starts the regular RGB/Depth viewer.
+
+4. The expected default model path is configured in:
+   config\camera2_d455f.yaml -> localization.yolo_weights
+
+5. To inspect model class names and IDs, run:
+   .venv\Scripts\python.exe -c "from ultralytics import YOLO; m=YOLO(r'models\camera2\xiangqi_piece_yolo.pt'); print(m.names)"
+
+IMPORTANT:
+- The model must be compatible with Ultralytics YOLO .pt loading.
+- camera2.yolo_viewer currently displays boxes, class, confidence and robust
+  depth measurements. It does NOT send robot motion commands.
+- To calculate a point in UR3e Base coordinates, T_tool_camera Hand-Eye
+  calibration (and, when needed, measured board-plane calibration) must be
+  completed and independently checked. The RTDE robot monitor remains
+  read-only until every commissioning gate is satisfied.
+- A one-class model named 'piece' can locate generic pieces, while a 14-class
+  model can also validate piece identity. For compatibility with the current
+  Xiangqi labels, preferred names are red_K, red_A, red_B, red_N, red_R,
+  red_C, red_P, black_k, black_a, black_b, black_n, black_r, black_c, black_p.
+
+
+============================================================
+CAMERA 2 POSITION-FIRST / HIGH-RECALL MODE
+============================================================
+
+- YOLO confidence duoc ha ve 0.12 va bat augmented inference de uu tien recall.
+- Hough Circle bo sung cac candidate hinh tron ma YOLO bo sot.
+- Box xanh la YOLO. Vong/box vang POS? la circle-only candidate, co the co false positive.
+- Bo loc theo thoi gian yeu cau candidate xuat hien it nhat 2 frame.
+- Click vao candidate de chon; nhan S de luu camera2\captures\pick_targets_*.json.
+- File JSON co bounding box, tam pixel, Depth, MAD, Camera XYZ va Base XYZ neu calibration hop le.
+- Base XYZ chi duoc tinh khi co config\handeye_calibration_d455f.json va UR3E_IP trong
+  robot_controller\.env.robot. Viewer chi doc RTDE Receive, khong gui lenh di chuyen/Tool I/O.
+- Dam bao UR3E_IP khop IP hien tai trong log cua ban (hien tai ban dang bao 192.168.1.10).
+- High-recall co the them nham candidate; khong cho robot gap truc tiep tu box vang/low-confidence.
+
+
+============================================================
+TU DONG TIM DUNG QUAN THEO NUOC DI CAMERA 1
+============================================================
+
+Camera 2 viewer hien co the lang nghe event ROBOT_TASK_STARTED tu server voi vai tro
+dashboard observer. No chi gui HELLO, khong gui lenh di chuyen/ARM/Tool I/O.
+
+De tu dong doi chieu source square (row,col) voi candidate camera 2, can ca hai:
+1. config\ur3e_real.yaml co calibration P00/P08/P90 duoc do thuc te.
+2. config\handeye_calibration_d455f.json co T_tool_camera da hieu chuan va doc lap xac minh.
+
+Viewer se tinh Camera XYZ tu Depth, Base XYZ tu Hand-Eye + RTDE TCP on dinh,
+sau do chon candidate gan source cell nhat theo BoardGeometry.
+Neu calibration chua hop le, viewer chi hien candidate/camera XYZ; khong tu chon Base target.
+
+============================================================
+GIAI DOAN TIEP THEO - CALIBRATION CAMERA 2 VA TOA DO GAT
+============================================================
+
+Trang thai moi nhat:
+- Camera 2 Position-First da tao duoc 32 candidates tren anh test gan nhat
+  (YOLO=31, circle fallback=1). Day la so candidate cua mot frame, khong phai
+  cam ket tat ca deu la quan that hay class deu dung.
+- YOLO viewer da hien thi ID #n gon hon; click vao candidate de xem chi tiet.
+- Nhan T khi robot/camera da dung yen de lay 5 frame Depth median cho candidate
+  dang chon. JSON luu tai camera2/captures/selected_target_stable_*.json.
+- Nhan S de luu snapshot tat ca candidates.
+- Chua co Base XYZ neu chua co Hand-Eye va RTDE TCP on dinh.
+
+1. BOARD GEOMETRY P00/P08/P90 (chi doc RTDE, jog robot thu cong tren pendant):
+
+  .venv\Scripts\python.exe -m robot_controller.calibrate_board --ip 192.168.1.10 --config config\ur3e_real.yaml
+
+  P00 = row 0, col 0 (giao diem tren-trai)
+  P08 = row 0, col 8 (giao diem tren-phai)
+  P90 = row 9, col 0 (giao diem duoi-trai)
+
+  Cung active TCP, cung orientation, cung board-plane height. Sau do validate:
+
+  .venv\Scripts\python.exe -m robot_controller.validate_board_geometry --ip 192.168.1.10 --config config\ur3e_real.yaml --cells "4,4;9,8" --max-error-mm 8
+
+2. EYE-IN-HAND CALIBRATION (checkerboard co dinh tren ban, jog bang pendant):
+
+  .venv\Scripts\python.exe -m camera2.capture_handeye_sample --ip 192.168.1.10 --square-size-m 0.020 --pattern-cols 7 --pattern-rows 5 --samples camera2/calibration/handeye_samples.json
+
+  0.020m chi la vi du neu canh o checkerboard thuc su da do la 20mm.
+  Thu >=12 tu the da dang ca vi tri va huong; khong doi TCP/camera bracket.
+  Nhan S khi checkerboard ro va robot da dung; Q de ket thuc.
+
+  .venv\Scripts\python.exe -m camera2.handeye_calibration --samples camera2/calibration/handeye_samples.json --output config/handeye_calibration_d455f.json --method TSAI
+
+  .venv\Scripts\python.exe -m camera2.validate_handeye --samples camera2/calibration/handeye_samples.json --handeye config/handeye_calibration_d455f.json
+
+  Validation nay kiem tra su nhat quan cua checkerboard co dinh qua nhieu pose;
+  van phai kiem chung voi diem chuan doc lap truoc khi dung cho gắp.
+
+3. SAU KHI CA HAI CALIBRATION HOP LE:
+- Chay start_camera2_yolo.bat.
+- Viewer doc Hand-Eye file, doc actual_TCP_pose read-only tu UR3e IP trong
+  robot_controller/.env.robot va tinh Base XYZ neu TCP dung yen.
+- Board Geometry cho phep doi chieu candidate voi o co (row,col).
+- Khi Game Manager bat dau luot robot, server gui ROBOT_TASK_STARTED; Camera 2
+  quan sat event nay va tim candidate gan o nguon.
+
+CANH BAO:
+- Dong chu "No ROBOT_TASK_STARTED event" chi co nghia Game Manager chua phat
+  sinh robot task; khong phai loi camera.
+- Camera 2 khong goi moveL/moveJ hay Tool I/O. Hardware Pick & Place bi khoa vi V6 motion-only.
+- Khong bat ARM/motion truoc khi hoan tat commissioning, validation,
+  workspace va collision review.
+
+4. VALIDATE SAI SO MOT DIEM GAP SAU KHI BASE XYZ DA CO:
+- Chay start_camera2_yolo.bat, click dung candidate o mot giao diem da biet,
+  nhan T de chup Depth median 5 frame.
+- Chay (thay filename/row/col bang du lieu thuc te):
+
+  .venv\Scripts\python.exe -m camera2.validate_pick_point --record camera2/captures/selected_target_stable_YYYYMMDD_HHMMSS.json --robot-config config\ur3e_real.yaml --row 6 --col 4 --tolerance-mm 8
+
+- Tool so sanh XY cua Camera-2 Base XYZ voi XY giao diem do tu P00/P08/P90;
+  Z khong gate vi mat quan cao hon mat ban. Lap lai nhieu o de danh gia sai so.

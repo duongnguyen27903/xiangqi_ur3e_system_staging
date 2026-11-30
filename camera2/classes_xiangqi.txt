@@ -1,0 +1,16 @@
+# YOLO11s checkpoint class order (class_id: class_name -> game_piece_code)
+0  black_advisor  -> b_a
+1  black_cannon   -> b_c
+2  black_chariot  -> b_r
+3  black_elephant -> b_b
+4  black_general  -> b_k
+5  black_horse    -> b_n
+6  black_pawn     -> b_p
+7  chessboard     -> EXCLUDED_FROM_PICK_TARGETS
+8  red_advisor    -> r_a
+9  red_cannon     -> r_c
+10 red_chariot    -> r_r
+11 red_elephant   -> r_b
+12 red_general    -> r_k
+13 red_horse      -> r_n
+14 red_pawn       -> r_p

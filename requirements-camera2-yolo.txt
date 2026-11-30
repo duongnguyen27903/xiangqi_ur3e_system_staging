@@ -1,0 +1,2 @@
+# Exact Ultralytics version recorded in the uploaded checkpoint metadata.
+ultralytics==8.4.174

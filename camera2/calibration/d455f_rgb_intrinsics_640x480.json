@@ -1,0 +1,51 @@
+{
+  "camera_model": "Intel RealSense D455f RGB",
+  "resolution": {
+    "width": 640,
+    "height": 480
+  },
+  "board": {
+    "type": "ChArUco",
+    "squares_x": 7,
+    "squares_y": 5,
+    "square_length_m": 0.035,
+    "marker_length_m": 0.026,
+    "dictionary": "DICT_5X5_100"
+  },
+  "camera_matrix": [
+    [
+      394.25226879778415,
+      0.0,
+      319.7091333956805
+    ],
+    [
+      0.0,
+      394.21674304315735,
+      251.6053504782473
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "distortion_coefficients": [
+    -0.0743309018136975,
+    0.1599500408869261,
+    0.003372056531488624,
+    -0.002858931338673441,
+    -0.1800069884708625
+  ],
+  "intrinsics": {
+    "fx": 394.25226879778415,
+    "fy": 394.21674304315735,
+    "cx": 319.7091333956805,
+    "cy": 251.6053504782473
+  },
+  "reprojection_rms_px": 0.43174341393830873,
+  "views_used": 36,
+  "captured_views": 36,
+  "opencv_version": "5.1.0",
+  "calibrated_utc": "2026-11-28T03:57:03.741754+00:00",
+  "note": "RGB intrinsics only; not depth-color extrinsics, hand-eye, board-plane, TCP, or robot Base calibration."
+}

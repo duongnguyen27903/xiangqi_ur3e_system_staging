@@ -1,0 +1,6 @@
+# Intel RealSense D455f support is listed in librealsense SDK 2.59.2+ with
+# firmware 5.17.3.10+. Python 3.12 Windows x64 wheel is available.
+pyrealsense2==2.59.2.11152
+numpy>=1.24
+opencv-contrib-python>=4.9
+PyYAML>=6.0

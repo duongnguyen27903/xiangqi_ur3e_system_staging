@@ -1,0 +1,942 @@
+[
+  {
+    "tcp_pose_m_rad": [
+      0.06784204764946722,
+      -0.3779030980424841,
+      0.2031887241765778,
+      -0.32117429792841046,
+      -2.999634704718688,
+      -0.19318908399961074
+    ],
+    "R_target_camera": [
+      [
+        0.9952098039654588,
+        0.04893202430007167,
+        -0.08463511735048428
+      ],
+      [
+        -0.06304745777611383,
+        0.9828828523620362,
+        -0.1731078178495611
+      ],
+      [
+        0.07471588960189253,
+        0.17761462645448114,
+        0.9812596905561917
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.09453374190069139,
+      -0.008110506466767645,
+      0.3396326171940993
+    ],
+    "camera_frame_number": 1572,
+    "camera_timestamp_ms": 1796006997981.1797,
+    "captured_utc": "2026-11-30T02:49:58.015227+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.2647122061081613,
+    "tcp_motion_check_translation_m": 2.0499899183728935e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 0.00011193934334133326
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.06043974377588262,
+      -0.31327431655720933,
+      0.2342328378151859,
+      0.2605403843921808,
+      2.839225652682367,
+      0.16276444751420976
+    ],
+    "R_target_camera": [
+      [
+        0.9511840851347757,
+        0.034758135510368396,
+        0.3066605749067894
+      ],
+      [
+        0.014088037306881749,
+        0.987711994770238,
+        -0.15564877960278792
+      ],
+      [
+        -0.3083023895320301,
+        0.15237088764865883,
+        0.9390062562123855
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.1280271071364891,
+      -0.0770184179978689,
+      0.41415562989939136
+    ],
+    "camera_frame_number": 2327,
+    "camera_timestamp_ms": 1796007048354.6091,
+    "captured_utc": "2026-11-30T02:50:48.369800+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.3005973996674676,
+    "tcp_motion_check_translation_m": 1.0711715309213035e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 6.884799375892887e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.10147259846208798,
+      -0.27775458946420667,
+      0.11283184595818918,
+      0.23693524080487172,
+      2.687040187797299,
+      -0.025452823567339914
+    ],
+    "R_target_camera": [
+      [
+        0.8998755163135118,
+        -0.002537021374388836,
+        0.43613944864233084
+      ],
+      [
+        0.00580601812460254,
+        0.9999641554714791,
+        -0.006162623284629029
+      ],
+      [
+        -0.43610818072242946,
+        0.00807782735377275,
+        0.8998579906919844
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.17220871434253862,
+      -0.07930891925082934,
+      0.352376826223315
+    ],
+    "camera_frame_number": 3325,
+    "camera_timestamp_ms": 1796007114942.0552,
+    "captured_utc": "2026-11-30T02:51:54.952656+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.37656451891494025,
+    "tcp_motion_check_translation_m": 1.2047152123852657e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 3.9730238355537186e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.029148739402825773,
+      -0.2566910983502985,
+      0.27453311222233423,
+      0.2577957601891439,
+      3.0751074123070627,
+      -0.038025868775087124
+    ],
+    "R_target_camera": [
+      [
+        0.997807754459567,
+        0.001021765660805929,
+        0.06617130144776313
+      ],
+      [
+        -0.0005156296315230639,
+        0.9999704866651278,
+        -0.007665502252988083
+      ],
+      [
+        -0.0661771808589595,
+        0.007614577706075879,
+        0.9977788326778229
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.09325897944925028,
+      -0.10800650323857704,
+      0.4372260540038552
+    ],
+    "camera_frame_number": 4707,
+    "camera_timestamp_ms": 1796007207150.017,
+    "captured_utc": "2026-11-30T02:53:27.164292+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.4074289226219271,
+    "tcp_motion_check_translation_m": 1.0173840258441001e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 4.21923401588113e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.05122621636349182,
+      -0.23572611007070715,
+      0.13326955629252063,
+      0.23268192871743323,
+      2.996531029662831,
+      -0.632406000872491
+    ],
+    "R_target_camera": [
+      [
+        0.9996390827051136,
+        -0.015333900662297943,
+        0.022058463658148675
+      ],
+      [
+        0.00581502967093691,
+        0.9251387302186004,
+        0.379584661543959
+      ],
+      [
+        -0.02622765255231986,
+        -0.37931939225406675,
+        0.9248939987380177
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.07701551190241411,
+      -0.059272719846389335,
+      0.3558072168686545
+    ],
+    "camera_frame_number": 5324,
+    "camera_timestamp_ms": 1796007248316.7383,
+    "captured_utc": "2026-11-30T02:54:08.330527+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.6165904272155138,
+    "tcp_motion_check_translation_m": 7.831432357217328e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 5.534762766924738e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.17753069322406834,
+      -0.2984338569847003,
+      0.16054736849173223,
+      -0.22431780666577505,
+      -2.527916373849624,
+      0.013584301911328476
+    ],
+    "R_target_camera": [
+      [
+        0.8241999014849948,
+        0.010732003528063496,
+        -0.5661972681781489
+      ],
+      [
+        -0.05268876901829675,
+        0.9969367587955325,
+        -0.05780131989492177
+      ],
+      [
+        0.5638425454073694,
+        0.0774720792449263,
+        0.8222406344410415
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.05792754439089955,
+      -0.07257810578743677,
+      0.3047926156857944
+    ],
+    "camera_frame_number": 6022,
+    "camera_timestamp_ms": 1796007294887.7656,
+    "captured_utc": "2026-11-30T02:54:54.899605+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.20606324443774438,
+    "tcp_motion_check_translation_m": 7.92609795839082e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 5.084435908966742e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.19504052452143425,
+      -0.2605319190539571,
+      0.1624540528255153,
+      0.5443464024048874,
+      -2.3493645002157413,
+      0.3520162762946766
+    ],
+    "R_target_camera": [
+      [
+        0.5723451607687656,
+        -0.42830880021128503,
+        -0.6992657496303857
+      ],
+      [
+        0.5562089175294082,
+        0.8293670845447996,
+        -0.052743522203424265
+      ],
+      [
+        0.6025385108068527,
+        -0.3587503459722772,
+        0.7129134114739542
+      ]
+    ],
+    "t_target_camera_m": [
+      0.0006895727064352003,
+      -0.03223890630068604,
+      0.3818559392297065
+    ],
+    "camera_frame_number": 6965,
+    "camera_timestamp_ms": 1796007357806.3296,
+    "captured_utc": "2026-11-30T02:55:57.824034+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.18481182387892406,
+    "tcp_motion_check_translation_m": 2.1627740305000104e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 5.769223511355788e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.19503744064209422,
+      -0.26053406339326296,
+      0.16247034982294178,
+      0.7548411362672095,
+      -2.434991110316277,
+      -0.19768595846509252
+    ],
+    "R_target_camera": [
+      [
+        0.5743030959249359,
+        -0.6951749110670926,
+        -0.43232834400938114
+      ],
+      [
+        0.5542203559575398,
+        0.7188392536396924,
+        -0.41965452990409635
+      ],
+      [
+        0.6025078846399704,
+        0.0014037270354332054,
+        0.7981116955020007
+      ]
+    ],
+    "t_target_camera_m": [
+      0.09586923299778567,
+      -0.07038429912901088,
+      0.32556842202094155
+    ],
+    "camera_frame_number": 7272,
+    "camera_timestamp_ms": 1796007378288.9592,
+    "captured_utc": "2026-11-30T02:56:18.300101+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.1674352376910503,
+    "tcp_motion_check_translation_m": 1.3742835708684014e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 2.8586844868406468e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.12901700012651823,
+      -0.26260660900645266,
+      0.25572062478758917,
+      1.0256636064604674,
+      -2.714206637099068,
+      0.017876982888789767
+    ],
+    "R_target_camera": [
+      [
+        0.592857024848316,
+        -0.7714323025792936,
+        -0.23111198719497947
+      ],
+      [
+        0.7612120158097374,
+        0.6304835462435325,
+        -0.15181160990864773
+      ],
+      [
+        0.2628246850561782,
+        -0.08592264226261052,
+        0.9610101375488878
+      ]
+    ],
+    "t_target_camera_m": [
+      0.08228591890778357,
+      -0.061361037681709994,
+      0.41960936529276405
+    ],
+    "camera_frame_number": 7803,
+    "camera_timestamp_ms": 1796007413717.6772,
+    "captured_utc": "2026-11-30T02:56:53.732634+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.1819008237280429,
+    "tcp_motion_check_translation_m": 8.103077285842599e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 5.677154165743709e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.11416823530425371,
+      -0.33337839897341104,
+      0.176572876544863,
+      -1.3523515410069178,
+      -2.5705287016987493,
+      -0.2853597181895969
+    ],
+    "R_target_camera": [
+      [
+        0.6953838205552744,
+        0.6774927131866025,
+        -0.2396767942229825
+      ],
+      [
+        -0.7170105274104576,
+        0.67652093126721,
+        -0.16797420379309544
+      ],
+      [
+        0.04834506895772804,
+        0.2886573282222414,
+        0.9562111174688724
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.1450178009158065,
+      -0.0083528357933786,
+      0.28884688819129894
+    ],
+    "camera_frame_number": 9037,
+    "camera_timestamp_ms": 1796007496051.2727,
+    "captured_utc": "2026-11-30T02:58:16.064665+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.34044232462277807,
+    "tcp_motion_check_translation_m": 7.086432501396117e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 3.397371474760801e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.0451554731633312,
+      -0.3333746302455801,
+      0.1765730604686424,
+      1.2841843651004767,
+      2.6306423296470696,
+      0.5792117401419893
+    ],
+    "R_target_camera": [
+      [
+        0.7398326160622819,
+        0.6705773638759585,
+        0.05453163547529799
+      ],
+      [
+        -0.5757519957301482,
+        0.6729745719905544,
+        -0.46434347725243375
+      ],
+      [
+        -0.3480766289528667,
+        0.31213975157179297,
+        0.8839747936822112
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.2107751809062066,
+      0.035537316717527495,
+      0.33328523786002406
+    ],
+    "camera_frame_number": 9367,
+    "camera_timestamp_ms": 1796007518069.7683,
+    "captured_utc": "2026-11-30T02:58:38.099884+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.2557579993641823,
+    "tcp_motion_check_translation_m": 9.044954823418587e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 6.240917218832305e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.04516042187567018,
+      -0.2696907970774616,
+      0.1765664279642492,
+      1.9313775966474072,
+      2.055274116969398,
+      0.4042031790322478
+    ],
+    "R_target_camera": [
+      [
+        0.22430896964208877,
+        0.969846144452334,
+        0.09530971739044825
+      ],
+      [
+        -0.8690123219103806,
+        0.24332626303253682,
+        -0.4308246906649499
+      ],
+      [
+        -0.4410250225395761,
+        0.01381252364933086,
+        0.8973885132340415
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.2125025855736255,
+      0.12360678930232918,
+      0.3884257463793292
+    ],
+    "camera_frame_number": 9607,
+    "camera_timestamp_ms": 1796007534082.1643,
+    "captured_utc": "2026-11-30T02:58:54.094147+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.24831397399014452,
+    "tcp_motion_check_translation_m": 2.451874212123014e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 0.00014798247308576314
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.04515929656755387,
+      -0.26968337143723375,
+      0.17656270293371865,
+      1.9268597847933568,
+      1.7436091962652123,
+      -0.07724499032610047
+    ],
+    "R_target_camera": [
+      [
+        0.01208207220931988,
+        0.8942948292743018,
+        0.44731508119487373
+      ],
+      [
+        -0.9355356580779439,
+        0.16804659590682147,
+        -0.31069820416088373
+      ],
+      [
+        -0.3530255741384716,
+        -0.4147253307158573,
+        0.8386750527271131
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.09738590100803333,
+      0.17101374342292386,
+      0.4401946124348185
+    ],
+    "camera_frame_number": 9807,
+    "camera_timestamp_ms": 1796007547426.0713,
+    "captured_utc": "2026-11-30T02:59:07.438917+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.2778695768236645,
+    "tcp_motion_check_translation_m": 7.650563092155336e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 9.418620156862328e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.045158818428991346,
+      -0.26968653214943294,
+      0.14996467843923275,
+      1.7598937034088933,
+      1.4163066959436101,
+      0.35890104481280455
+    ],
+    "R_target_camera": [
+      [
+        -0.19608986129998213,
+        0.8935816672088206,
+        0.4038075907207022
+      ],
+      [
+        -0.6843554333920097,
+        0.17021945366304347,
+        -0.7090013951900865
+      ],
+      [
+        -0.7022865562448053,
+        -0.4153759039989674,
+        0.5781491600745021
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.08039607936281552,
+      0.07435676981757529,
+      0.4378207456132103
+    ],
+    "camera_frame_number": 10039,
+    "camera_timestamp_ms": 1796007562905.4624,
+    "captured_utc": "2026-11-30T02:59:22.917254+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.40791999014068403,
+    "tcp_motion_check_translation_m": 5.446374998037003e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 7.56819762920256e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.04921955694796032,
+      -0.2719530740969831,
+      0.2534178171254611,
+      -1.904080154555452,
+      -2.310259017571742,
+      0.21595051102736915
+    ],
+    "R_target_camera": [
+      [
+        0.36012832568193853,
+        0.9319168072719094,
+        -0.04287952151849106
+      ],
+      [
+        -0.9187612228001413,
+        0.3622671456626604,
+        0.15697238818409476
+      ],
+      [
+        0.16181904869425273,
+        -0.017134161711619494,
+        0.986671686014212
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.22125680762328215,
+      0.13537291695662468,
+      0.39953739597251375
+    ],
+    "camera_frame_number": 10847,
+    "camera_timestamp_ms": 1796007616815.9048,
+    "captured_utc": "2026-11-30T03:00:16.832251+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.27660312524283603,
+    "tcp_motion_check_translation_m": 1.39408191067993e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 5.583867679773314e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.1721684205537095,
+      -0.27194790814577957,
+      0.10791852460429455,
+      -1.2023309526127481,
+      -2.367920478187759,
+      0.6241310031855313
+    ],
+    "R_target_camera": [
+      [
+        0.6512981787324301,
+        0.7194280004374725,
+        -0.24131729023499318
+      ],
+      [
+        -0.5565909756231415,
+        0.6690763754606177,
+        0.4924868421139412
+      ],
+      [
+        0.5157685219502051,
+        -0.18644075731186813,
+        0.8361953574244945
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.13515739865112697,
+      -0.003679522343801063,
+      0.29915936718943203
+    ],
+    "camera_frame_number": 11319,
+    "camera_timestamp_ms": 1796007648308.0564,
+    "captured_utc": "2026-11-30T03:00:48.320977+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.19779561446338445,
+    "tcp_motion_check_translation_m": 5.692240275239601e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 4.952270937004503e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.054089386699995926,
+      -0.23550796434824817,
+      0.02727914760195449,
+      0.3206803499487505,
+      -2.4033210137963392,
+      0.2169603584470696
+    ],
+    "R_target_camera": [
+      [
+        0.6622085382485998,
+        -0.3318960911640323,
+        -0.671807142371
+      ],
+      [
+        0.3793694518833455,
+        0.9216592074810599,
+        -0.08138257948181793
+      ],
+      [
+        0.646187798436633,
+        -0.20097086837504774,
+        0.7362418347365195
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.002290445292659181,
+      -0.13456092605880454,
+      0.1621913396418478
+    ],
+    "camera_frame_number": 12259,
+    "camera_timestamp_ms": 1796007711024.8953,
+    "captured_utc": "2026-11-30T03:01:51.033233+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.35823826100615125,
+    "tcp_motion_check_translation_m": 5.785356602475464e-06,
+    "tcp_motion_check_rotation_vector_norm_rad": 7.000220887798451e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      0.0870372400172738,
+      -0.28300964418453267,
+      0.08068657859235903,
+      -0.18050676754815762,
+      -2.4064730408858432,
+      0.02708279937392456
+    ],
+    "R_target_camera": [
+      [
+        0.7465088380031317,
+        -0.03287825562014934,
+        -0.6645626946275198
+      ],
+      [
+        -0.0215588378325247,
+        0.9970588323826339,
+        -0.07354523287807174
+      ],
+      [
+        0.6650261433165805,
+        0.06922936569949939,
+        0.7436044134015881
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.08686793217106292,
+      -0.07958754852283148,
+      0.17142960272455968
+    ],
+    "camera_frame_number": 12630,
+    "camera_timestamp_ms": 1796007735778.468,
+    "captured_utc": "2026-11-30T03:02:15.788565+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.31808757876626936,
+    "tcp_motion_check_translation_m": 1.8948383237548835e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 7.414579836476067e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.10137143209163488,
+      -0.25830806208775153,
+      0.091079054961795,
+      0.14258081594433117,
+      2.287410634800114,
+      0.10639241085889573
+    ],
+    "R_target_camera": [
+      [
+        0.6541922446007985,
+        -0.04645624771963065,
+        0.7549002080752006
+      ],
+      [
+        0.09626127975183323,
+        0.995108925842102,
+        -0.02218088658997018
+      ],
+      [
+        -0.7501774944136276,
+        0.08717822409977234,
+        0.6554644796768941
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.08651343818406855,
+      -0.12221560254220032,
+      0.3656226275869187
+    ],
+    "camera_frame_number": 13173,
+    "camera_timestamp_ms": 1796007772008.5293,
+    "captured_utc": "2026-11-30T03:02:52.019282+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.3589020029082873,
+    "tcp_motion_check_translation_m": 1.7816897709988706e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 6.418797886475283e-05
+  },
+  {
+    "tcp_pose_m_rad": [
+      -0.01357623125766548,
+      -0.2593446232514396,
+      0.08659139050886051,
+      0.9908612604538163,
+      2.0974134703590885,
+      -0.30195024066051346
+    ],
+    "R_target_camera": [
+      [
+        0.5204133397405643,
+        0.4242457448184878,
+        0.7410705120455667
+      ],
+      [
+        -0.6222814376830572,
+        0.7827150056027428,
+        -0.011091993482041818
+      ],
+      [
+        -0.5847527410240838,
+        -0.45538200228786463,
+        0.6713355821473459
+      ]
+    ],
+    "t_target_camera_m": [
+      -0.10183293116742947,
+      0.031260150693061615,
+      0.3779991069015426
+    ],
+    "camera_frame_number": 13532,
+    "camera_timestamp_ms": 1796007795961.8037,
+    "captured_utc": "2026-11-30T03:03:15.973139+00:00",
+    "charuco_board": {
+      "squares_x": 7,
+      "squares_y": 5,
+      "square_length_m": 0.035,
+      "marker_length_m": 0.026,
+      "dictionary": "DICT_5X5_100"
+    },
+    "intrinsics_file": "camera2\\calibration\\d455f_rgb_intrinsics_640x480.json",
+    "detected_corner_count": 24,
+    "reprojection_rmse_px": 0.5461649475221664,
+    "tcp_motion_check_translation_m": 1.1466450938594037e-05,
+    "tcp_motion_check_rotation_vector_norm_rad": 3.0552605109969105e-05
+  }
+]

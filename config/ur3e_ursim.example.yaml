@@ -1,0 +1,10 @@
+robot:
+  model: ur3e
+  # Replace with the host IP / mapped RTDE endpoint shown by your URSim Docker setup.
+  ip: 127.0.0.1
+  backend: ur_rtde
+connection:
+  timeout_s: 5.0
+  frequency_hz: 500.0
+safety:
+  enable_motion: false

@@ -1,0 +1,50 @@
+{
+  "transform_name": "T_tool_camera",
+  "meaning": "^tool T_camera; maps camera-frame points into active TCP/tool frame",
+  "units": "metres and radians",
+  "method": "PARK",
+  "sample_count": 20,
+  "matrix": [
+    [
+      0.9856942579473057,
+      0.1684160362619443,
+      0.006547410138814991,
+      -0.0037540553734228994
+    ],
+    [
+      -0.1685229439089541,
+      0.9842283898032849,
+      0.053800502613751466,
+      -0.10300648041209585
+    ],
+    [
+      0.00261672046080072,
+      -0.05413423533262651,
+      0.99853023857016,
+      -0.153426594634624
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "consistency_validation": {
+    "sample_count": 20,
+    "fixed_target_base_translation_mean_m": [
+      0.12427038496498091,
+      -0.4503280954645989,
+      0.003330183084171251
+    ],
+    "target_translation_rms_mm": 4.9458593224774186,
+    "target_translation_max_mm": 10.827561277641601,
+    "target_rotation_rms_deg": 0.9938844097241989,
+    "target_rotation_max_deg": 1.8353846720438391,
+    "tcp_translation_span_mm": 304.8932467258718,
+    "tcp_rotation_span_deg": 156.8284782010648,
+    "reprojection_rmse_mean_px": 0.31460999995571604,
+    "within_consistency_gates": true,
+    "note": "Internal fixed-target consistency only; independently validate against a measured point before robot motion."
+  }
+}

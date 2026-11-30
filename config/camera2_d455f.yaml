@@ -1,0 +1,60 @@
+camera:
+  model: Intel RealSense D455f
+  # Windows currently reports USB 2.1. Keep the profile conservative and
+  # synchronized rather than requesting a USB 3.x-only stream combination.
+  serial: "309622301084"
+  width: 640
+  height: 480
+  fps: 15
+  depth_fps: 15
+  color_fps: 15
+  usb2_mode: true
+
+# USB 2.x conservative profile: 640x480 @ 15 FPS for both streams.
+# This prioritizes stable paired RGB/depth frames over maximum frame rate.
+depth:
+  min_m: 0.34
+  max_m: 2.0
+  reliable_min_m: 0.34
+  min_valid_ratio: 0.20
+  min_samples: 8
+  max_depth_mad_m: 0.025
+  display_max_m: 1.5
+  stable_capture:
+    settle_frames: 2
+    sample_frames: 5
+    min_frame_support: 3
+  spatial_filter:
+    enabled: true
+    smooth_alpha: 0.55
+    smooth_delta: 20
+    magnitude: 2
+    hole_filling: 0
+
+localization:
+  yolo_weights: "models/camera2/xiangqi_piece_yolo.pt"
+  # Position-first / high-recall: class identity may be wrong, keep likely piece boxes.
+  confidence_threshold: 0.12
+  image_size: 640
+  augment: true
+  circle_fallback: true
+  circle_min_radius_px: 12
+  circle_max_radius_px: 28
+  circle_param2: 32
+  circle_min_distance_px: 24
+  stable_min_hits: 2
+  stable_max_missed: 3
+  stable_iou_threshold: 0.18
+  stable_center_distance_ratio: 0.35
+  exclude_classes: []
+  # Never fill these with guessed matrices/heights.
+  T_tool_camera: null
+  board_plane_point_base_m: null
+  board_plane_normal_base: null
+  piece_top_height_m: null
+  max_reprojection_error_px: null
+  max_depth_mad_m: 0.030
+  min_depth_valid_ratio: 0.15
+  min_depth_samples: 6
+  # Wider inner crop supports both YOLO boxes and small circle proposals.
+  depth_inner_fraction: 0.55
