@@ -15,4 +15,4 @@ setup_v6.log
 # camera2/captures/
 # camera2/calibration/handeye_samples.json
 # config/handeye_calibration_d455f.json
-models/camera2/*.pt
+# models/camera2/*.pt
